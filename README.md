@@ -5,9 +5,15 @@ Se utiliza un enfoque de **Machine Learning** para identificar las característi
 
 
 ## 📂 Estructura del Repositorio
-- **data/** → contiene los datos utilizados en el análisis (`BBDD_Hospitalización.xlsx`).  
-- **notebooks/** → Jupyter Notebooks con el análisis y modelado de datos (`Taller3.ipynb`).  
-- **README.md** → documentación del proyecto.  
+- `BBDD_Hospitalización.xlsx` → datos usados en el análisis (570 pacientes, 20 variables).
+- `Taller3.ipynb` → notebook con el análisis y el modelo.
+- `README.md` → documentación del proyecto.
+
+## 🔒 Sobre los datos
+Los datos están **anonimizados**: no traen nombres, documentos, fechas ni ningún otro dato que identifique
+a un paciente. Solo tienen variables clínicas: edad, diabetes, PSA, biopsias previas, antibiótico de la
+profilaxis, número de muestras, complicaciones infecciosas, cultivos y días de hospitalización.
+Se usaron con fines académicos, dentro de un taller de machine learning.
 
 
 ## 🔎 Contenido del Proyecto
@@ -34,16 +40,12 @@ Se utiliza un enfoque de **Machine Learning** para identificar las característi
 
 
 ## ⚙️ Instrucciones de Uso
-1. Clonar el repositorio:  
-   ```bash
-   git clone https://github.com/MiguelGalleg05/biopsia-prostata-analitica-ml.git
-   cd biopsia-prostata-analitica-ml
-   
-### Instalar dependencias necesarias:
-pip install -r requirements.txt
-
-### Ejecutar el notebook principal:
-jupyter notebook notebooks/Taller3.ipynb
+```bash
+git clone https://github.com/MiguelGalleg05/biopsia-prostata-analitica-ml.git
+cd biopsia-prostata-analitica-ml
+pip install pandas numpy scikit-learn matplotlib seaborn openpyxl jupyter
+jupyter notebook Taller3.ipynb
+```
 
 ### 🛠️ Tecnologías utilizadas
 Python (Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn)
